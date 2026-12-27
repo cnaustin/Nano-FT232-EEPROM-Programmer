@@ -2,6 +2,8 @@
 
 Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32KB) parallel EEPROMs**, built with an **Arduino Nano (FT232RL)**, two daisy-chained **74HC595** shift registers, and a native **Windows C CLI uploader** (`flash_eeprom.exe`) for **Ben Eater's 6502 computer**.
 
+![Modular 3-Board Architecture](docs/images/3-board-architecture.png)
+
 ---
 
 ## 1. Bill of Materials (BOM)
@@ -29,9 +31,13 @@ Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32
 
 ## 2. Wiring Reference
 
+![AT28C256 ZIF Carrier Board Wiring](docs/images/eeprom-carrier-zif.png)
+
 ### 2.1 Nano to Shift Registers (`74HC595` #1 & #2)
 * Tie `VCC` (Pin 16) and `/SRCLR` (Pin 10) to `+5V` on both chips; tie `GND` (Pin 8) and `/OE` (Pin 13) to `GND` on both chips.
 * **Nano `D2`** $\rightarrow$ 1st `74HC595` Pin 14 (`SER`) | **Nano `D3`** $\rightarrow$ both Pin 11 (`SRCLK`) | **Nano `D4`** $\rightarrow$ both Pin 12 (`RCLK`) | **1st Pin 9 (`QH'`)** $\rightarrow$ 2nd Pin 14 (`SER`).
+
+![Nano Programmer Board Wiring](docs/images/nano-programmer-wiring.png)
 
 ### 2.2 Left 14-Pin Header (ZIF / AT28C256 Pins 1–14)
 
@@ -98,3 +104,4 @@ Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32
 | **64B repeats** | Address lines not shifting | `74HC595` `Pin 9` $\rightarrow$ `Pin 14`, `D3` (`SRCLK`), `D4` (`RCLK`), `/OE` to `GND` |
 | **1 bit stuck** | Loose/swapped data wire | Continuity on `D5`–`D12` $\rightarrow$ ZIF Pins 11–13, 15–19 |
 | **Random errors** | Power dip or crosstalk | `0.1 µF` decoupling caps on all 3 ICs; ribbon cables ≤ 6 in (15 cm) |
+
