@@ -81,34 +81,9 @@ Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32
 
 ## 3. Build & Usage
 
-> **Work in progress...**
-
-1. **Flash Firmware:** Disconnect the 14-pin ribbon cables from the Nano Programmer Board and upload [`firmware/AT28C256_Programmer/AT28C256_Programmer.ino`](firmware/AT28C256_Programmer/AT28C256_Programmer.ino) via the Arduino IDE.
-2. **Compile Uploader (`MSYS2 UCRT64`):**
-   ```bash
-   gcc -O2 -Wall -Wextra -o host/flash_eeprom.exe host/flash_eeprom.c
-   ```
-3. **Program & Verify ROM (replace `COM4` with your FT232 COM port):**
-   ```powershell
-   .\host\flash_eeprom.exe COM4 rom.bin
-   ```
-   *(Append `--lock` to re-enable Software Data Protection after verification.)*
-4. **Run on 6502:** Unplug USB from the Nano, swap the two 14-pin ribbon cables to your 6502 board, power on, and press Reset.
-
----
+> **Work in Progress...**
 
 ## 4. Troubleshooting Checklist
 
-> **Work in progress...**
-
-> **Work in progress...**
-
-| Symptom | Likely Cause | Check |
-| :--- | :--- | :--- |
-| **All `0xFF`** | Write not latched or SDP locked | Nano `A2` $\rightarrow$ `/WE`, `A0` $\rightarrow$ `/CE`, `10 kΩ` pull-up to `+5V` |
-| **All `0x00`** | Data bus stuck low or `/OE` conflict | Nano `A1` $\rightarrow$ `/OE`, right cable Pin 1 alignment |
-| **64B repeats** | Address lines not shifting | `74HC595` `Pin 9` $\rightarrow$ `Pin 14`, `D3` (`SRCLK`), `D4` (`RCLK`), `/OE` to `GND` |
-| **1 bit stuck** | Loose/swapped data wire | Continuity on `D5`–`D12` $\rightarrow$ ZIF Pins 11–13, 15–19 |
-| **Random errors** | Power dip or crosstalk | `0.1 µF` decoupling caps on all 3 ICs; ribbon cables ≤ 6 in (15 cm) |
-
+> **Work in Progress...**
 
