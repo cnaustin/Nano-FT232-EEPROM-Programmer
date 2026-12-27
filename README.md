@@ -81,6 +81,8 @@ Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32
 
 ## 3. Build & Usage
 
+> **Work in progress...**
+
 1. **Flash Firmware:** Disconnect the 14-pin ribbon cables from the Nano Programmer Board and upload [`firmware/AT28C256_Programmer/AT28C256_Programmer.ino`](firmware/AT28C256_Programmer/AT28C256_Programmer.ino) via the Arduino IDE.
 2. **Compile Uploader (`MSYS2 UCRT64`):**
    ```bash
@@ -96,6 +98,8 @@ Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32
 ---
 
 ## 4. Troubleshooting Checklist
+
+> **Work in progress...**
 
 > **Work in progress...**
 
