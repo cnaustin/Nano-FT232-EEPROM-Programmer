@@ -97,6 +97,8 @@ Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32
 
 ## 4. Troubleshooting Checklist
 
+> **Work in progress...**
+
 | Symptom | Likely Cause | Check |
 | :--- | :--- | :--- |
 | **All `0xFF`** | Write not latched or SDP locked | Nano `A2` $\rightarrow$ `/WE`, `A0` $\rightarrow$ `/CE`, `10 kΩ` pull-up to `+5V` |
@@ -104,4 +106,5 @@ Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32
 | **64B repeats** | Address lines not shifting | `74HC595` `Pin 9` $\rightarrow$ `Pin 14`, `D3` (`SRCLK`), `D4` (`RCLK`), `/OE` to `GND` |
 | **1 bit stuck** | Loose/swapped data wire | Continuity on `D5`–`D12` $\rightarrow$ ZIF Pins 11–13, 15–19 |
 | **Random errors** | Power dip or crosstalk | `0.1 µF` decoupling caps on all 3 ICs; ribbon cables ≤ 6 in (15 cm) |
+
 
