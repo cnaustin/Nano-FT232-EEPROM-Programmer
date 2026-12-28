@@ -1,6 +1,6 @@
 ﻿# Nano-FT232-EEPROM-Programmer
 
-Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32KB) parallel EEPROMs**, built with an **Arduino Nano (FT232RL)**, two daisy-chained **74HC595** shift registers, and a native **Windows C CLI uploader** (`flash_eeprom.exe`) for **Ben Eater's 6502 computer**.
+Modular breadboard programmer and swappable ZIF carrier board for **AT28C256 (32KB) parallel EEPROMs**, built with an **Arduino Nano (FT232RL)**, two daisy-chained **74HC595** shift registers, and a native **Windows C CLI uploader**.
 
 ![Modular 3-Board Architecture](docs/images/3-board-architecture.png)
 
